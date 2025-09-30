@@ -3,7 +3,7 @@ import styles from './page.module.css'
 
 function page() {
   return (
-    <div className={styles.container}>hello world</div>
+    <div className={styles.container}>hello World</div>
   )
 }
 
